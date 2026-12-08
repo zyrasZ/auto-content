@@ -1,0 +1,39 @@
+# Byte-compiled / Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# Node / Next.js
+node_modules/
+frontend/.next/
+frontend/out/
+frontend/playwright-report/
+frontend/test-results/
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+
+# Local Databases & Media
+*.db
+*.sqlite
+*.sqlite3
+backend/storage/
+backend/media/
+storage/
+media/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
